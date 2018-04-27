@@ -1,6 +1,7 @@
 # Uppgifter
 ## Minimal insamlings app
 ### Backend
+* Användardatabas och inlogning, email invites, be om nytt lösen per email
 * Databas för att spara Individual och Family entries
 * Ström av updateringar från entries databasen
 * Storage lösning för bilderna
@@ -12,3 +13,14 @@
 * InviteIndividual Edit knapp i IndividualView låter dig bjuda in individen till systemt efter att ha frågat om email och satt ett slumpmässigt lösenord som skickas i en email inbjudan.
 ### Övrigt
 * QA testare som plockar ändrignar utvecklarna checkar in på master branchen, testar av dem och updaterar produktions varianten på prod branchen.
+## Förbättringsideer
+* Logga in mha google/facebook/... konto
+* Phonegap/Cordova variant med bättre integration av mobil kameran
+* Native android app
+* Nativ ios app
+## Andra uppgifter
+* Gör en mer ordentlig design av ett frontend
+* Skriv en alternativ fronten i ditt favoritframework
+* Skriv en alternativ backen i ditt favoritspråk
+* Google efter färdiga lösningar som vi kan använda istället
+
