@@ -18,6 +18,7 @@
 * Phonegap/Cordova variant med bättre integration av mobil kameran
 * Native android app
 * Nativ ios app
+* Rita ut var alla bor på en karta och animera den över tiden
 ## Andra uppgifter
 * Gör en mer ordentlig design av ett frontend
 * Skriv en alternativ fronten i ditt favoritframework
