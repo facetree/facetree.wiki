@@ -16,6 +16,7 @@
 ## Förbättringsideer
 ### Backend
 * AWS/firebase/... backend
+* Hantera multiple träd från en och samma backend
 ### Frontend
 * Phonegap/Cordova variant med bättre integration av mobil kameran
 * Native android app
