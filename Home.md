@@ -14,10 +14,14 @@
 ### Övrigt
 * QA testare som plockar ändrignar utvecklarna checkar in på master branchen, testar av dem och updaterar produktions varianten på prod branchen.
 ## Förbättringsideer
-* Logga in mha google/facebook/... konto
+### Backend
+* AWS/firebase/... backend
+### Frontend
 * Phonegap/Cordova variant med bättre integration av mobil kameran
 * Native android app
 * Nativ ios app
+### Övrigt
+* Logga in mha google/facebook/... konto
 * Rita ut var alla bor på en karta och animera den över tiden
 ## Andra uppgifter
 * Gör en mer ordentlig design av ett frontend
