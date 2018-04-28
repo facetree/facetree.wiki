@@ -29,4 +29,4 @@
 * Skriv en alternativ fronten i ditt favoritframework
 * Skriv en alternativ backen i ditt favoritspråk
 * Google efter färdiga lösningar som vi kan använda istället
-
+* Kolla upp de legala aspekterna och sätt ihop ett klick avtal om det behövs
