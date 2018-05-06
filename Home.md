@@ -33,5 +33,5 @@
 * TreeView - En vy där man kan navigera släktträdet som visar en ättling (bild och namn) tillsammans med sin(a) ingifta och deras barn och barnens ingifta och pilar för att navigera uppåt/neråt i trädet.
 * IndividualView - Genom att klicka på en person i TreeView visas den personen bild i fullskärm tillsmans med namn och övrig info.
 * EditIndividual - Edit knapp i IndividualView gör vyn editerbar så man kan ändra info samt läga till och ta bort respektive, barn och bilder.
-* InviteIndividual Edit knapp i IndividualView låter dig bjuda in individen till systemt efter att ha frågat om email och satt ett slumpmässigt lösenord som skickas i en email inbjudan.
+* InviteIndividual En knapp i IndividualView låter dig bjuda in individen till systemt efter att ha frågat om email och satt ett slumpmässigt lösenord som skickas i en email inbjudan.
 
