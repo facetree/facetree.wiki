@@ -5,6 +5,8 @@
 * Editera släktträdet
 * Bjuda in nya användare från släkten
 * Inloggning/Resetta lösenord
+
+## Mer fancy insamlings app
 * Authentiseringen i swagger ui:t
 * Övergirpande designen
 * Funktionaliteten
