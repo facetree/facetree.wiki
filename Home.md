@@ -1,3 +1,7 @@
+# Feature requests
+* Möjligheten att lägga in information om respektive person i from av text, bilder, lenkar, facebookid, ...
+* Jag vet någon kanske var det du Håkan som gick omkring med släktträdet i Västerås och bockade av alla den pratat med. Vore kul om det fanns en sådan funktion i appen
+
 # Fokusförslag
 ## Minimal insamlings app
 * Navigera släktträdet trädet
